@@ -1,0 +1,5 @@
+{
+  "name": "PackMate",
+  "description": "An iOS-style travel packing preparation app with preset scenarios.",
+  "requestFramePermissions": []
+}
